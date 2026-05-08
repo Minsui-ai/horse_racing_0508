@@ -1,3 +1,5 @@
+import os
+import matplotlib.pyplot as plt
 import matplotlib.font_manager as fm
 import logging
 
