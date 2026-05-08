@@ -1,11 +1,13 @@
-import os
-import matplotlib.pyplot as plt
-import koreanize_matplotlib
+import matplotlib.font_manager as fm
 import logging
 
 def setup_font():
-    """Matplotlib 한글 폰트 설정 (koreanize-matplotlib 사용)"""
-    # 기본적으로 import 만으로 설정되지만, 추가 설정이 필요할 경우 여기서 처리
+    """Matplotlib 한글 폰트 설정 (폰트 파일 직접 지정)"""
+    font_path = 'NanumGothic.ttf'
+    if os.path.exists(font_path):
+        font_prop = fm.FontProperties(fname=font_path)
+        plt.rcParams['font.family'] = font_prop.get_name()
+    
     plt.rcParams['axes.unicode_minus'] = False
 
 def get_logger(name):

@@ -8,6 +8,6 @@ matplotlib
 seaborn
 plotly
 streamlit
-koreanize-matplotlib
+setuptools
 joblib
 scipy
